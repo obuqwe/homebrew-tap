@@ -1,11 +1,11 @@
 cask "native" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.0"
-  sha256 arm:   "c0a34057f145d0184c99c50264a9bfeb9851081d0f9bc80a5d79a26b5dc96de2",
-         intel: "1eabee2dcb5dca1debef4a5f96edbe2a59e9c904a1f9b55f04ef1a54c5952d60"
+  version "1.0.1"
+  sha256 arm:   "cafa92259edc58ebfc4bb758516b8c2fb8d5cf8530b511b7d424113b113f34ff",
+         intel: "3f9e3d4e312892fa1d7e130592985c01ffdcc1103b31f67e4fb71aa148987dfd"
 
-  url "https://github.com/obuqwe/native-tunnel/releases/download/v#{version}/Native-macos-#{arch}.zip"
+  url "https://github.com/obuqwe/native-tunnel/releases/download/v#{version}/Native-macos-#{arch}.dmg"
   name "Native"
   desc "Native macOS VPN and proxy client powered by sing-box"
   homepage "https://github.com/obuqwe/native-tunnel"
