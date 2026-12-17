@@ -2,8 +2,8 @@ cask "native" do
   arch arm: "arm64", intel: "x86_64"
 
   version "1.0.1"
-  sha256 arm:   "cafa92259edc58ebfc4bb758516b8c2fb8d5cf8530b511b7d424113b113f34ff",
-         intel: "3f9e3d4e312892fa1d7e130592985c01ffdcc1103b31f67e4fb71aa148987dfd"
+  sha256 arm:   "a365fe927c0073c394f7f0898c42b65f0784a6cd9d37a86e059d18ffd32f21cf",
+         intel: "f4e38da24194116839569ca71592b7d043dfe9f702bce9872c67a00e0ce6e76e"
 
   url "https://github.com/obuqwe/native-tunnel/releases/download/v#{version}/Native-macos-#{arch}.dmg"
   name "Native"
